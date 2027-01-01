@@ -4,7 +4,7 @@
 
 一个带歌词画面的音乐播放器，Mac、Windows、iPhone 都有。
 
-**最近在内测**，更新会比较勤。哪里不好用，写信到 kefu@wannamusic.cn
+**最近在内测**，隔一阵就会换新版。用着别扭，写信到 kefu@wannamusic.cn 说一声。
 
 官网：https://wannamusic.cn
 
